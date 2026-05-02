@@ -1,0 +1,254 @@
+{
+  "semana": 4,
+  "titulo_semana": "EL PODER DE UN CORAZÓN TRANSFORMADO",
+  "dias": [
+    {
+      "dia_id": 22,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 22 <span style='color:#00A884'>EL ENEMIGO</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_biblica_inicial",
+          "contenido": "<i>\"Y estas señales seguirán a los que creen: En mi nombre echarán fuera demonios; hablarán nuevas lenguas...\"</i>.\n<b>(Marcos 16:17-18)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Señor Jesús instruyó a Sus discípulos sobre la necesidad de echar fuera demonios en Su nombre. Como cristianos, estamos inmersos en una guerra espiritual y nuestra responsabilidad es luchar en ella. Sun Tzu, en el arte de la estrategia, enseñaba: <i>\"Si sabes y entiendes bien quién es tu enemigo, y sabes bien quién eres tú, no tienes que temer el resultado\"</i>."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La mayor artimaña del adversario es pasar desapercibido, haciendo que el pecado parezca algo leve o insignificante. El enemigo es un ser espiritual creado por Dios que, a causa del orgullo, fue expulsado del Reino y ahora busca bloquear el mensaje de salvación."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando pecamos, el enemigo adquiere un <b>derecho legal</b> sobre nuestras vidas para afligirnos a través de principados y potestades. Sin embargo, Jesús vino para deshacer las obras del diablo, anulando el acta de los decretos en la cruz y despojando a los poderes de las tinieblas."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Escribe y memoriza los siguientes versículos: Colosenses 2:14, Apocalipsis 12:11 y Lucas 10:19."
+      ],
+      "recuerda": "Jesús ya triunfó sobre nuestro adversario en la Cruz del Calvario.",
+      "estudia": [
+        "Salmos 38",
+        "Salmos 39",
+        "Proverbios 22",
+        "Hechos 8"
+      ]
+    },
+    {
+      "dia_id": 23,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 23 <span style='color:#00A884'>UNA VIDA DE CONQUISTA</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_biblica_inicial",
+          "contenido": "<i>\"O haced el árbol bueno, y su fruto bueno, o haced el árbol malo, y su fruto malo; porque por el fruto se conoce el árbol\"</i>.\n<b>(Mateo 12:33)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Un buen árbol debe dar buen fruto; si eres un árbol de Cristo, tu vida debe reflejar integridad, justicia y verdad. Asistir a la iglesia no garantiza la salvación; lo que demuestra la vida del Padre en ti es el fruto que das a través de tus acciones y palabras."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Jesús enseñó que de la abundancia del corazón habla la boca. Las palabras negativas reflejan un mal fruto, mientras que un corazón lleno de Dios pronuncia palabras de fe, esperanza y optimismo alineadas con Su Palabra."
+        },
+        {
+          "tipo": "lista_pasos",
+          "contenido": [
+            "<b>Arrepentimiento:</b> Un cambio genuino que quita los derechos legales del enemigo.",
+            "<b>Fe:</b> Alimentada por el contacto diario con la Palabra de Dios.",
+            "<b>Oración:</b> El canal establecido para comunicarnos con el Padre y conquistar bendiciones.",
+            "<b>Ayuno:</b> Arma poderosa para mover la mano de Dios de forma sobrenatural."
+          ]
+        }
+      ],
+      "vive_la_leccion": [
+        "1. El ayuno es abstenerse de comer con un propósito espiritual. Determina una situación que necesites conquistar y realiza un ayuno por tres días (puedes elegir el horario según tus actividades).",
+        "2. Durante el ayuno, dedica tiempo a orar específicamente por esa necesidad y a leer la Biblia."
+      ],
+      "recuerda": "Para ser un conquistador debes ser un árbol que da buen fruto.",
+      "estudia": [
+        "Salmos 40",
+        "Salmos 41",
+        "Proverbios 23",
+        "Hechos 9"
+      ]
+    },
+    {
+      "dia_id": 24,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 24 <span style='color:#00A884'>EL ARMA SECRETA</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Durante la Segunda Guerra Mundial, Oskar Schindler salvó a más de 1000 judíos de la muerte, convirtiéndose en un arma secreta para su supervivencia. Aunque la historia registra muchas batallas ganadas por armas secretas, no existe una más excelente que la que Dios ha dado a Sus hijos: <b>la Sangre de Jesús</b>."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En Egipto, antes de la última plaga, Dios instruyó a los padres a aplicar la sangre del cordero en los dinteles de sus casas usando un hisopo. Esa sangre era un prototipo de la Sangre de Jesús, y el hisopo representa nuestra confesión. Todo creyente debe conocer el poder de confesar lo que la Sangre de Jesús hace por nosotros."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "<b>Redención:</b> Significa rescatar o sacar de esclavitud mediante un precio. La humanidad fue esclavizada por Satanás y solo la Sangre de Jesús podía cubrir el costo de nuestro rescate. Al proclamar con fe el poder de Su Sangre, declaramos que ahora pertenecemos al Reino de los cielos."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Confiesa: <i>'Por la Sangre de Jesús he sido redimido del poder del enemigo. Satanás no tiene poder sobre mi vida porque he sido trasladado al Reino de Jesucristo'</i>.",
+        "2. Escribe y memoriza Efesios 1:7a."
+      ],
+      "recuerda": "La Sangre de Jesús nos ha redimido.",
+      "estudia": [
+        "Salmos 42",
+        "Salmos 43",
+        "Proverbios 24",
+        "Hechos 10"
+      ]
+    },
+    {
+      "dia_id": 25,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 25 <span style='color:#00A884'>TODOS MIS PECADOS SON PERDONADOS</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_biblica_inicial",
+          "contenido": "<i>\"Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré un corazón de carne\"</i>.\n<b>(Ezequiel 36:26)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando Jesús perdonó al paralítico, enseñó que recibir el perdón de pecados es lo más importante, pues trae libertad en todas las áreas y desaparece los argumentos en nuestra contra. Perdonar es la máxima expresión de amor que una persona puede dar a otra."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La Sangre de Jesús es el único medio que puede limpiar el pecado porque es una sangre pura, no contaminada por la desobediencia de Adán. Al confesar que nuestros pecados fueron perdonados con plena certeza, derrotamos la estrategia del adversario que busca mantener el control sobre nuestra vida a través de la culpa."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Confiesa con fe: <i>'Por la Sangre de Jesús todos mis pecados han sido perdonados'</i>.",
+        "2. Escribe y memoriza Efesios 1:7b."
+      ],
+      "recuerda": "La Sangre de Jesús hace que no haya pecado que Dios no pueda perdonar.",
+      "estudia": [
+        "Salmos 44",
+        "Salmos 45",
+        "Proverbios 25",
+        "Hechos 11"
+      ]
+    },
+    {
+      "dia_id": 26,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 26 <span style='color:#00A884'>MÁS BLANCO QUE LA NIEVE</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_biblica_inicial",
+          "contenido": "<i>\"Purifícame con hisopo, y seré limpio; lávame, y seré más blanco que la nieve\"</i>.\n<b>(Salmos 51:7)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La palabra <b>puro</b> está directamente relacionada con un sacrificio; en nuestro caso, el sacrificio del Hijo de Dios, perfecto y sin mancha. Así como en el tiempo de Moisés la sangre aplicada en los postes selló la liberación de Israel, la Sangre de Jesús nos libera hoy de la esclavitud del pecado para siempre."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Apóstol Juan enseña que si andamos en luz y tenemos comunión, la Sangre de Jesús nos limpia (nos está limpiando ahora) de todo pecado. Es un proceso de purificación continuo que impide que la mancha del pecado toque nuestro corazón. Dios puede guardarnos en completa pureza siempre como resultado de la obediencia a Su Palabra."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Confiesa: <i>'Porque ando en la luz y tengo comunión con mis hermanos, la Sangre de Jesús me está limpiando ahora y continuamente de todo pecado'</i>.",
+        "2. Escribe y memoriza 1 Juan 1:7."
+      ],
+      "recuerda": "La Sangre de Jesús me limpia continuamente de mis pecados.",
+      "estudia": [
+        "Salmos 46",
+        "Salmos 47",
+        "Salmos 48",
+        "Salmos 49",
+        "Proverbios 26",
+        "Hechos 12"
+      ]
+    },
+    {
+      "dia_id": 27,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 27 <span style='color:#00A884'>COMO SI NUNCA HUBIERA PECADO</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La historia de Betty Anne Waters, quien dedicó 18 años a estudiar derecho para demostrar la inocencia de su hermano Kenny mediante ADN, nos enseña que el verdadero amor tiene un precio y requiere sacrificio. De la misma manera, Jesús se entregó por completo para conquistar nuestra liberación."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Muchos cristianos intentan controlar su vieja naturaleza, pero esta puede sublevarse en cualquier momento; la única forma de tratarla es dándole muerte. Jesús tomó nuestro lugar y nos dio Su vida para que la naturaleza de pecado fuera destruida. En la Cruz se llevó a cabo un <b>intercambio divino</b>: Jesús llevó nuestros pecados y a cambio nos dio Su justicia."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Al que no conoció pecado, Dios lo hizo pecado por nosotros para que fuésemos hechos justicia de Dios en Él (2 Corintios 5:21). Debido a este sacrificio, Dios ya no nos ve en nuestra condición pecaminosa, sino que nos ve como a Su Hijo: sin mancha ni pecado."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Confiesa: <i>'Por la Sangre de Jesús, yo he sido justificado y Dios me ve como si nunca hubiese pecado'</i>.",
+        "2. Escribe y memoriza Romanos 5:8-9."
+      ],
+      "recuerda": "La Sangre de Jesús te justifica.",
+      "estudia": [
+        "Salmos 50",
+        "Proverbios 6",
+        "Hechos 13"
+      ]
+    },
+    {
+      "dia_id": 28,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 28 <span style='color:#00A884'>SEPARADO PARA DIOS</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La historia de Michael Oher, narrada en la película <i>The Blind Side</i>, muestra cómo un joven rescatado de la pobreza pudo desarrollarse plenamente al ser adoptado por una familia que le brindó gracia y un nuevo hogar. De la misma manera, cada creyente ha hallado gracia ante el Padre celestial para ser apartado del mal, limpiado y santificado conforme a Su bondad."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En la noche de la pascua en Egipto, los israelitas aplicaron la sangre del cordero en los dinteles de sus casas como señal de protección divina mientras el juicio pasaba por la nación. Aunque los padres se protegieron dentro de sus hogares, la Escritura enseña que Jesús <i>'padeció fuera de la puerta'</i> para santificar al pueblo mediante Su propia sangre."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Ser santificado significa haber sido separado para Dios. La Sangre de Jesús no solo nos redimió, sino que nos apartó de la potestad del maligno para darnos vida en abundancia. Al confesar con fe los beneficios de la Sangre, la atmósfera cambia y el enemigo retrocede, pues los demonios no soportan que se les recuerde la obra redentora de la Cruz."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Busca un lugar de privacidad y confiesa de manera audible lo que la Sangre de Jesús ha hecho por tu vida:",
+        "• 'Por la Sangre de Jesús he sido redimido del poder del enemigo. Satanás no tiene poder sobre mi vida'.",
+        "• 'Por la Sangre de Jesús todos mis pecados han sido perdonados'.",
+        "• 'Porque camino en la luz... la Sangre de Jesucristo me limpia ahora y de manera continua'.",
+        "• 'Por la Sangre de Jesús, yo he sido justificado y Dios me ve como si nunca hubiese pecado'.",
+        "• 'Por la Sangre de Cristo soy santificado y separado para Dios'."
+      ],
+      "recuerda": "Fuiste separado para servir a Jesús.",
+      "estudia": [
+        "Salmos 51",
+        "Proverbios 28",
+        "Hechos 14",
+        "Hechos 15"
+      ]
+    }
+  ]
+}

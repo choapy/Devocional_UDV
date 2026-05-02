@@ -1,0 +1,261 @@
+{
+  "semana": 2,
+  "titulo_semana": "EL MEJOR NEGOCIO DE TU VIDA",
+  "dias": [
+    {
+      "dia_id": 8,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 8 <span style='color:#00A884'>EL MEJOR NEGOCIO DE TU VIDA</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_biblica_inicial",
+          "contenido": "<i>\"También el reino de los cielos es semejante a un mercader que busca buenas perlas, que, habiendo hallado una perla preciosa, fue y vendió todo lo que tenía, y la compró\"</i>.\n<b>(Mateo 13:45-46)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Señor Jesús nos habla de un mercader de perlas que hallando una de ellas muy valiosa, fue y vendió todo lo que tenía para obtenerla. El Señor es ese mercader, que sin importar lo alto que fuera el precio, entregó todo lo que tenía por comprar esa perla, que nos representa a nosotros."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Dr. Derek Prince recibió una palabra profética que se constituyó en el fundamento de su ministerio: <i>\"Considera la obra del calvario, una obra perfecta, perfecta con respecto a todo, perfecta en todos sus aspectos\"</i>. Él se dio cuenta de que la obra del calvario es la fuente de provisión absoluta."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Ninguno comprendía que una vez Jesús fuera levantado en aquella Cruz, se abrirían las puertas de esperanza para todas las personas de todas las razas, culturas y épocas; todos serían atraídos a Jesús por medio de la Cruz."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "No había otra manera en que la redención se hubiera podido llevar a cabo si no era a través de la muerte y del sacrificio de Jesucristo. El apóstol Pablo decía: <i>\"Con Cristo estoy juntamente crucificado, ya no vivo yo, mas Cristo vive en mí\"</i> (Gálatas 2:20a)."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Conoce detalladamente el plan de Salvación respondiendo:\n• ¿Con qué propósito vino Jesús al mundo? (1 Timoteo 1:15)\n• ¿Jesús cometió algún pecado? (Hebreos 4:15)\n• ¿Qué llevó Jesús por nosotros en la Cruz? (1 Pedro 2:24)",
+        "2. Declara: La Cruz abrió la puerta de esperanza a mi vida. Sé que todo lo puedo en Cristo, porque Él me fortalece."
+      ],
+      "recuerda": "La obra de la Cruz es perfecta y debo experimentar su revelación a diario.",
+      "estudia": [
+        "Salmos 16",
+        "Salmos 17",
+        "Proverbios 8",
+        "Juan 9"
+      ]
+    },
+    {
+      "dia_id": 9,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 9 <span style='color:#00A884'>JESÚS TOMA NUESTRO LUGAR</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Dios buscó la manera de salvarnos y encontró que la única vía de redención era por medio de Su Hijo Jesucristo. Jesús aceptó tomar nuestro lugar e ir al suplicio de la crucifixión por amor a nosotros."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El amor de Dios es incondicional (<b>Ágape</b>). En el griego existen cuatro términos para el amor:\n1. <b>Estorgue:</b> afecto natural.\n2. <b>Eros:</b> amor emocional.\n3. <b>Filia:</b> amor fraternal.\n4. <b>Ágape:</b> amor incondicional."
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "emerald_center",
+          "contenido": "<i>\"Mas Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros\"</i>.\n<b>(Romanos 5:8)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El amor <b>Ágape</b> es altruista; da sin requerir nada a cambio y ama al que no lo merece, a pesar de sufrir decepciones y rechazo. La muerte de Jesús en la Cruz demostró en plenitud este amor."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Piensa en un ejemplo que conozcas de amor ágape y escríbelo.",
+        "2. Memoriza Romanos 5:8.",
+        "3. ¿Por qué el hecho de que Cristo haya muerto por los impíos es una muestra de amor ágape?"
+      ],
+      "recuerda": "La mayor manifestación del amor perfecto de Dios fue el sacrificio de Jesús en la Cruz.",
+      "estudia": [
+        "Salmos 18",
+        "Proverbios 9",
+        "Juan 10"
+      ]
+    },
+    {
+      "dia_id": 10,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 10 <span style='color:#00A884'>EL MILAGRO DEL INTERCAMBIO</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_biblica_inicial",
+          "contenido": "<i>\"Verá el fruto de la aflicción de su alma, y quedará satisfecho; por su conocimiento justificará mi siervo justo a muchos, y llevará las iniquidades de ellos\"</i>.\n<b>(Isaías 53:11)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La Cruz del Calvario fue un <b>intercambio divino</b> y preestablecido por el mismo Dios. Todo lo malo que éramos recayó sobre Jesús para que todo lo bueno que Jesús es viniese sobre nosotros. El Señor Jesús dijo: <i>\"yo he venido para que tengan vida, y para que la tengan en abundancia\"</i> (Juan 10:10)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Desde el momento en que Dios creó al hombre, el adversario se determinó a robarle su felicidad. Pero de antemano Dios Padre había planeado que Jesús viniera a este mundo para revertir toda esa maldición por medio de Su muerte. El decreto de muerte estaba sobre todos nosotros, pero Jesús tomó nuestro lugar para que la deuda fuese cancelada."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Al recibir esta revelación, se opera el milagro del intercambio. Dios toma esa naturaleza rebelde y pecadora y la pone sobre el cuerpo de Su Hijo Jesucristo. Así mismo, todas las bendiciones de Dios que le corresponden a Jesús vendrán a ser nuestras si rendimos todo lo que somos a Él."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. ¿En qué consiste el intercambio? En la Cruz dejamos nueve cosas para recibir nueve de Jesús. Lee los versos y completa:\n• Jesús tomó mi <b>CASTIGO</b> y me dio <b>PERDÓN</b> (Isaías 53:5).\n• Jesús tomó mi <b>MUERTE</b> y me dio <b>VIDA ETERNA</b> (Romanos 6:23).\n• Jesús tomó mi <b>POBREZA</b> y me dio <b>ABUNDANCIA</b> (2 Corintios 8:9)."
+      ],
+      "recuerda": "La mayor manifestación del amor perfecto de Dios fue el sacrificio de Jesús en la Cruz.",
+      "estudia": [
+        "Salmos 19",
+        "Proverbios 10",
+        "Juan 11"
+      ]
+    },
+    {
+      "dia_id": 11,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 11 <span style='color:#00A884'>LIBERTAD A LOS PIES DE LA CRUZ</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En la antigüedad era común comerciar con esclavos; los esclavos no tenían derecho a opinar, era como si no tuvieran voluntad. De cierta manera estábamos en el mercado de esclavos, pero Jesús decidió pagar un precio por nuestro rescate: <b>Su Sangre</b>."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La muerte de Jesús y Su resurrección es el evento más significativo del mundo espiritual. Lo mejor que le puede pasar a una persona es encontrarse con la Cruz, pues a través de ella se experimenta la vida eterna, sanidad y libertad de toda maldición."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Determínate a:\n• Entregar a Jesús tus debilidades y acepta Su fortaleza. Escribe cuáles entregas hoy.\n• Entregar tus pecados por medio del arrepentimiento y acepta Su salvación.\n• Si estás luchando con enfermedad física, pide oración confiando en Santiago 5:14-15.",
+        "2. Declara: Por la sangre de Jesús he sido redimido del poder del enemigo y mis pecados han sido perdonados."
+      ],
+      "recuerda": "Todo lo puedo en Cristo que me fortalece.",
+      "estudia": [
+        "Salmos 20",
+        "Salmos 21",
+        "Proverbios 11",
+        "Juan 12"
+      ]
+    },
+    {
+      "dia_id": 12,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 12 <span style='color:#00A884'>HASTA LA ÚLTIMA GOTA</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Señor lo dio todo por nosotros; dio hasta la última pieza de Sí mismo para que pudiéramos venir a Él con libertad. Por esta razón, derramó cada gota de Su sangre en siete ocasiones diferentes, todas con un propósito específico:"
+        },
+        {
+          "tipo": "lista_bullets",
+          "contenido": [
+            "<b>Sangre por Su sudor:</b> En Getsemaní, pagó el precio para sanar nuestras heridas y llevarse toda traición, angustia y dolor.",
+            "<b>Sangre por la Corona de Espinas:</b> Redimió la maldición de la tierra y nos permite vivir en bendición y prosperidad.",
+            "<b>Sangre de Su barba:</b> Su rostro perdió la identidad para que tú recuperaras la tuya.",
+            "<b>Sangre de Su espalda:</b> A través de Sus llagas, recibimos sanidad de toda enfermedad y liberación de rebeliones.",
+            "<b>Sangre de Sus manos:</b> Redimió nuestras manos de toda mala obra para activar los dones del Espíritu Santo.",
+            "<b>Sangre de Sus pies:</b> Para que todos nuestros pasos fueran redimidos, recuperáramos el rumbo y camináramos con propósito.",
+            "<b>Sangre de Su corazón:</b> Su corazón explotó para que el tuyo sea sano y tus emociones sean restauradas."
+          ]
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Escribe cada uno de los derramamientos de la Sangre de Jesús y el área que cada uno restituyó.",
+        "• Ejemplo: Por Su sudor de sangre me redimió de la traición."
+      ],
+      "recuerda": "Jesús derramó cada gota de Su Sangre con un propósito: la plenitud de mi redención.",
+      "estudia": [
+        "Salmos 22",
+        "Salmos 23",
+        "Proverbios 12",
+        "Juan 13"
+      ]
+    },
+    {
+      "dia_id": 13,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 13 <span style='color:#00A884'>EL INVALUABLE PRECIO QUE JESÚS PAGÓ POR MI</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La crucifixión romana es una de las muertes imaginables más dolorosas, pero el tormento del alma de Jesús se extiende infinitamente más allá de lo físico. Charles Spurgeon describe que parecería que el infierno fue puesto en una copa; Él la tomó y bebió la condenación hasta la última gota."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Jesús soportó un equivalente a todas las penas y miserias que Su pueblo tendría que haber sufrido, dando satisfacción a Dios por nuestros pecados. Él sufrió la ira que iba a ser derramada sobre nosotros."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Si Dios simplemente ignorara los pecados, no actuaría con justicia; el pecado debe pagarse con la muerte. Jesús pagó nuestra deuda y así satisfizo la justicia de Dios, permitiendo que nuestros pecados sean borrados."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Completa y memoriza estos versículos:",
+        "• Salmos 46:1: \"Dios es nuestro <b>amparo</b> y <b>fortaleza</b>, nuestro pronto auxilio en las <b>tribulaciones</b>\".",
+        "• Salmos 27:1: \"Jehová es mi luz y mi <b>salvación</b>; ¿de quién <b>temeré</b>?\"."
+      ],
+      "recuerda": "Jesús tomó en Su copa todo el castigo para que éste no me alcanzara.",
+      "estudia": [
+        "Salmos 24",
+        "Salmos 25",
+        "Proverbios 13",
+        "Juan 14",
+        "Juan 15"
+      ]
+    },
+    {
+      "dia_id": 14,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 14 <span style='color:#00A884'>PENSANDO EN LA CRUZ</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "<i>\"Siempre pensé que el amor tenía la forma de un corazón, pero realmente tiene la forma de una Cruz\"</i>."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Para un judío de la época de Jesús, la Cruz era un lugar de maldición donde morían los delincuentes más abominables; era la manera más cruel y vergonzosa de tortura. El historiador Cicerón decía que la sola mención de la cruz debería ser quitada del cuerpo, mente, ojos y oídos de un ciudadano romano."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Sin embargo, para un cristiano, la Cruz es la muestra más grande del amor verdadero, un lugar de victoria, libertad y la fuente de todas las bendiciones. Aquel madero abominable fue transformado por Dios para quitar toda maldición y darnos Su bendición."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Sólo Jesús tiene el poder de cambiar tan radicalmente las cosas, convirtiendo un símbolo de miseria en la mayor victoria jamás lograda. Todo lo malo que nosotros éramos quedó en Jesús, y todo lo bueno que era Jesús pasó a nosotros mediante nuestra fe en Él."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. ¿Podemos salvarnos a nosotros mismos por nuestras buenas obras? (Efesios 2:8-9 / Tito 3:5).",
+        "2. ¿Cuál es el medio que Dios usa para limpiar nuestros corazones de todo pecado? (1 Juan 1:7).",
+        "3. Si anhelamos ser salvos, ¿qué debemos hacer con nuestro corazón y con nuestra boca? (Romanos 10:9-10).",
+        "4. Si negamos a Jesús delante de los hombres, ¿qué hará Él? (Mateo 10:33)."
+      ],
+      "recuerda": "Todo lo malo que nosotros éramos quedó en Jesús, y todo lo bueno que es Jesús pasó a nosotros mediante nuestra fe en Él.",
+      "estudia": [
+        "Salmos 24",
+        "Salmos 25",
+        "Proverbios 13",
+        "Juan 14",
+        "Juan 15"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "semana": 7,
+  "titulo_semana": "TUS DECISIONES TE DEFINEN",
+  "dias": [
+    {
+      "dia_id": 43,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 43 <span style='color:#00A884'>DECÍDETE A SERVIR A JESÚS CON TODO TU CORAZÓN</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_inicial",
+          "contenido": "<i>\"La filosofía de alguien no se expresa de la mejor forma en palabras; se expresa en las decisiones que esa persona toma. A la larga, moldeamos nuestras vidas y nos moldeamos a nosotros mismos. El proceso no termina hasta que morimos. Y las decisiones que tomamos son, en últimas, nuestra propia responsabilidad\"</i>.\n<b>Eleanor Roosevelt</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Sin lugar a dudas, Saulo vino a convertirse en una de las figuras más importantes del cristianismo en la historia, debido a su firme determinación de servir a Jesús de todo corazón. Su conversión fue sobrenatural. Recibió la visión celestial, que lo hizo partícipe de la misión iniciada por Jesús: discipular naciones enteras."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "De pronto te podrás identificar con algunas de las etapas que Pablo experimentó al encontrarse con el Señor Jesucristo. Veamos algunas de las cosas que Pablo vivió, relatadas en el capítulo 9 del libro de Hechos:"
+        },
+        {
+          "tipo": "lista_bullets",
+          "contenido": [
+            "<b>Fue confrontado con su pasado (vs.4-5):</b> Conociendo la vida que llevaba Saulo, la respuesta a la pregunta que el Señor le hizo, \"¿Por qué me persigues?\", pudo haber sido muy sencilla, si hubiese tenido las fuerzas para responderle: \"Porque el celo por la tradición me consume\". A pesar de este sentimiento, la experiencia que Saulo tuvo cuando Jesús se le reveló, hizo que todo su conocimiento quedara sin fundamentos. Por primera vez se sintió incapaz de aferrarse a aquello que antes era su esperanza.",
+            "<b>Recibió la revelación de su propia naturaleza (v.6):</b> Saulo estaba temblando y temeroso en el momento en que el Señor le apareció en el camino. Cuando somos confrontados por Dios, lo oculto de nuestro corazón sale a la luz y sentimos vergüenza, pues vemos con claridad nuestra propia naturaleza, sintiéndonos débiles e impotentes ante Su Majestad. Esto nos asusta, nos espanta y nos pone a temblar, porque, ¿quién puede estar en pie ante Su presencia?",
+            "<b>Tuvo su primer encuentro (v.9):</b> Por tres días tuvo intimidad con Dios. Durante ese período no deseó comer ni beber, pues lo único que anhelaba era orar.",
+            "<b>Un hombre de Dios oró por él (v.17):</b> A través de este acto, Saulo recibió visión y la llenura del Espíritu Santo. Dios siempre usa personas para bendecirnos.",
+            "<b>Tomó la decisión de bautizarse (v.18):</b> Saulo, como hombre conocedor de la ley, sabía que Dios es un Dios de pactos, y entendió que la manera en que Él se relaciona con Su Iglesia es a través del pacto del bautismo, el cual nos identifica con la muerte de Jesús en la Cruz.",
+            "<b>Pasó un tiempo siendo discipulado (v.19):</b> Ese tiempo compartido con los líderes cristianos le proporcionó la base para desarrollar el ministerio que Dios le había confiado.",
+            "<b>Predicó diligentemente acerca de Jesucristo (v.20):</b> La conversión de Saulo fue algo que lo llevó a dar testimonio acerca de la experiencia que había tenido con Jesús, esto captó la atención de aquellos que lo conocían por su celo religioso, quienes se maravillaron de que se hubiera convertido al cristianismo.",
+            "<b>Se esforzó (v.22):</b> Es fundamental que todo aquel que haya pasado por un encuentro genuino con Jesús, se esfuerce y comparta con otros acerca de Su amor. Pablo, más adelante lo dijo así: \"Porque no me avergüenzo del evangelio, porque es poder de Dios para la salvación de todo aquel que cree\" (Romanos 1:16). Es importante que ahora que ya asististe a un Encuentro, te pongas en evidencia frente a otros, sean tus familiares, tus compañeros de oficina o tus vecinos. Debes compartir tu experiencia personal con cada uno de ellos acerca de lo que viviste al aceptar a Jesús. El ponernos en evidencia es muy importante, pues nos ayuda a mantener un alto testimonio ante ellos.",
+            "<b>Creyó que Jesús era el Cristo:</b> Aunque Saulo conocía las profecías bíblicas acerca del Mesías, no las pudo entender sino hasta cuando tuvo su propio encuentro con Jesús. La experiencia personal lo llevó a comprender la enseñanza bíblica. El apóstol Juan, al respecto, dice que la unción misma (es decir, el Espíritu Santo en nosotros) nos enseña todas las cosas (1 Juan 2:27)."
+          ]
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La experiencia de Pablo lo llevó a dejar las cosas que había vivido y entregó su vida por completo para servir a Dios, en el lugar, momento y modo que Él requería."
+        }
+      ],
+      "vive_la_leccion": [
+        "Escribe al frente de cada etapa vivida por Pablo: Si ya la viviste, escribe brevemente tu experiencia. Si no la has vivido, escribe (con otro color) por qué piensas que aún no lo has hecho: Confrontación con el pasado, Revelación de la propia naturaleza, El primer encuentro, Oración de parte de un hombre de Dios, Bautismo, Tiempo de Discipulado, Predicación de Jesucristo, Esfuerzo, Fe en Jesús."
+      ],
+      "recuerda": "La mejor decisión es vivir para Jesús.",
+      "estudia": [
+        "Salmos 82",
+        "Salmos 83",
+        "Salmos 84",
+        "Romanos 2"
+      ]
+    },
+    {
+      "dia_id": 44,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 44 <span style='color:#00A884'>DECÍDETE A ESTAR FIRME FRENTE AL ATAQUE</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "emerald_center",
+          "contenido": "<i>\"Por lo demás, hermanos míos, fortaleceos en el Señor, y en el poder de su fuerza. Vestíos de toda la armadura de Dios, para que podáis estar firmes contra las asechanzas del diablo\"</i>.\n<b>(Efesios 6:10-11)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Una de las estrategias que utiliza el enemigo luego de que hemos tenido un encuentro —en el cual se viven profundas experiencias de intimidad con Dios— es preparar un gran ataque, astuto y rápido, con el propósito de robar todo lo que recibimos de Dios en esos días. Debemos entender que a Satanás le cuesta aceptar que aquellos que fueron en otro tiempo sus esclavos, estén experimentando ahora la libertad de la vida cristiana, e intentará por todos los medios enfriarlos en su relación con Dios. Para ello, utilizará cosas que estas personas anhelaban en el pasado pero que no habían logrado conseguir, como, por ejemplo: propuestas de negocios ilícitos, un encuentro repentino con la mujer o joven que antes era inalcanzable, un ascenso en el trabajo que le demanda el tiempo que antes dedicaba a Dios y a Su obra, etc."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La película Las Crónicas de Narnia: el león, la bruja y el ropero, basada en el libro original de C.S. Lewis, consiste en el descubrimiento de un mundo fantástico por parte de cuatro hermanos británicos enviados lejos de casa para resguardarse de los bombardeos de la Segunda Guerra Mundial. Sin una figura de autoridad establecida, los dos hermanos mayores (Peter y Susan) se hacen cargo de los menores (Edmund y Lucy). Este hecho no le agrada al tercer hermano, Edmund, quien continuamente entra en contienda con sus hermanos. Una vez este personaje entra en el mundo de Narnia, se encuentra con la Bruja Blanca, quien usurpó el trono del verdadero rey, Aslan, y se proclama la reina de Narnia. En este encuentro, la bruja le ofrece a Edmund la posibilidad de tener su propio reino y a sus hermanos como súbditos si él se los entrega, pues estaba escrito en una profecía que este régimen de opresión habría de acabar por mano de cuatro niños humanos. El muchacho accede ante la propuesta y busca la oportunidad de entregar a sus hermanos, sin embargo, falla en su intento y cae prisionero de la bruja hasta que es rescatado por Aslan y por sus tres hermanos. El precio de su rescate fue la vida de Aslan. Al final de la historia, los cuatro son coronados reyes y reinas de Narnia, y lo que en un principio anhelaba el corazón de Edmund le es otorgado de una manera legítima."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Así como la bruja de esta historia quiso aprovecharse de lo que el muchacho deseaba en su corazón para seducirlo y llevarlo a traicionar a su familia, el adversario busca ocasión contra nosotros, ofreciéndonos cosas aparentemente muy atractivas, cuyo fin es de muerte, justo como hizo con el Señor Jesús en el momento de su tentación (Mateo 4:1-11). Sin embargo, cuando logramos discernir estos ataques y someter nuestra voluntad y nuestros deseos a Dios, podemos permanecer firmes ante ellos, lo cual hace que el enemigo huya, así como expresa el apóstol Santiago: \"Someteos, pues, a Dios; resistid al diablo, y huirá de vosotros\" (Santiago 4:7). Poner esta instrucción por obra trae inmensas recompensas. Para el joven Edmund fue la restauración personal, familiar y la adquisición legítima de su autoridad; para el Señor Jesús fue el ser exaltado hasta lo sumo (Filipenses 2:9) y reinar a la diestra de Dios (Marcos 16:19)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando Moisés vio que los ejércitos de Faraón estaban cabalgando hacia el pueblo de Israel con la intención de destruirlo, luego de haber logrado salir victoriosos de la esclavitud, se postró en tierra y clamó a Dios. Y el Señor le dijo: \"¿Por qué clamas a mí? Di a los hijos de Israel que marchen\" (Éxodo 14:15). A pesar de que el pueblo de Dios ya había obtenido la libertad y había salido de la tierra de Egipto, Faraón, en un último intento por regresarlos a la esclavitud, marchó en su contra con todo su ejército. La instrucción que Dios les dio fue que continuaran su camino y que no regresaran atrás."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Es importante mantenernos firmes en nuestra decisión por Cristo y continuar marchando a pesar de que el adversario venga con toda su fuerza para hacernos retroceder. El apóstol Pablo habla del peligro que hay en volver a la antigua vida después de tomar la determinación de seguir al Señor, diciendo \"Porque si las cosas que destruí, las mismas vuelvo a edificar, transgresor me hago\" (Gálatas 2:18). Si volvemos atrás, habiendo recibido la gracia del perdón de Dios que viene por medio del sacrificio de Jesús en la Cruz, habremos violado Su pacto y menospreciado la vida de abundancia que nos ofrece."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Recién comenzaba mi vida cristiana cuando supe que un primo mío se había convertido a Cristo. Un día nos encontramos en una reunión familiar, y cuál fue mi sorpresa cuando lo vi consumir licor al igual que las otras personas no creyentes. Esto produjo tanta tristeza en mi corazón que le pregunté por qué hacía esas cosas, a lo que me respondió: \"Quiero disfrutar de la vida y luego, antes de morir, me arrepentiré\". Le dije: \"Tú no sabes cuánto tiempo vas a vivir\"."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Aunque traté de persuadirlo de que se reconciliara con el Señor, todo fue en vano. Este joven, a los dos meses murió ahogado sin haber tenido una segunda oportunidad. Él era la luz de salvación para toda su familia, pero, por no estar firme frente al mundo, éste lo atrapó."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Efesios 6:11-12 nos instruye claramente sobre cómo alistarnos para estar firmes frente a todo ataque del enemigo. Completa la lista que nos dejó el Apóstol Pablo. Revístete con esta armadura espiritual cada día y mantente firme ante la tentación cuando ésta venga: Ceñidos vuestros lomos con..., Vestidos con la..., Calzados los pies con el..., Sobre todo, tomad el..., Tomad el..., Y la Espada del Espíritu que es la..."
+      ],
+      "recuerda": "No cederé ante la tentación del mundo.",
+      "estudia": [
+        "Salmos 85",
+        "Salmos 86",
+        "Salmos 87",
+        "1 Corintios 1",
+        "1 Corintios 2",
+        "1 Corintios 3"
+      ]
+    },
+    {
+      "dia_id": 45,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 45 <span style='color:#00A884'>DECÍDETE A ESTAR FIRME FRENTE A TI MISMO</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Debemos entender que dentro de nosotros existe una naturaleza que intenta rebelarse contra Dios para convertirnos en esclavos de nuestros propios deseos. Nuestra naturaleza carnal es tan peligrosa como un felino amaestrado que sólo necesita probar una gota de sangre para revivir su salvajismo y levantarse en contra de sus amos. Para evitar esto, es necesario tener en cuenta varios aspectos que el apóstol Pablo menciona en su carta a los Efesios:"
+        },
+        {
+          "tipo": "cita_biblica",
+          "contenido": "En cuanto a la pasada manera de vivir, despojaos del viejo hombre, que está viciado conforme a los deseos engañosos, y renovaos en el espíritu de vuestra mente, y vestíos del nuevo hombre, creado según Dios en la justicia y santidad de la verdad. Por lo cual, desechando la mentira, hablad verdad cada uno con su prójimo; porque somos miembros los unos de los otros. Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo, ni deis lugar al diablo. El que hurtaba, no hurte más, sino trabaje, haciendo con sus manos lo que es bueno, para que tenga qué compartir con el que padece necesidad. Ninguna palabra corrompida salga de vuestra boca, sino la que sea buena para la necesaria edificación, a fin de dar gracia a los oyentes. Y no contristéis al Espíritu Santo de Dios, con el cual fuisteis sellados para el día de la redención. Quítense de vosotros toda amargura, enojo, ira, gritería y maledicencia, y toda malicia. Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo. (Efesios 4:22-32)"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El pasaje anterior nos da ocho consejos prácticos que debemos poner por obra para renovar nuestra naturaleza:"
+        },
+        {
+          "tipo": "lista_pasos",
+          "contenido": [
+            "<b>Despójate de lo que eras:</b> \"Despojaos del viejo hombre, que está viciado conforme a los deseos engañosos\". Según el Diccionario de la Real Academia de la Lengua Española, estar viciado significa \"entregarse a los vicios, dejando la buena conducta que antes tenía\". Y la única manera de lograr ser libres es renovando nuestra mente por medio de la Palabra de Dios, lo cual producirá la santidad en nosotros.",
+            "<b>Desecha la mentira:</b> \"Por lo cual, desechando la mentira, hablad verdad cada uno con su prójimo\". La Palabra enseña que Satanás es el padre de la mentira (Juan 8:44), pero también que Jesús es el Camino, la Verdad y la Vida. Cuando nos hacemos parte de la familia de Dios, debemos hablar conforme a la verdad que proviene de Dios, no a la mentira que proviene del diablo.",
+            "<b>Altérate, pero no peques:</b> \"Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo\". Salomón dijo que el enojo reposa en el corazón de los necios (Eclesiastés 7:9), pero también dijo que la blanda respuesta quita la ira (Proverbios 15:1). Siempre debemos procurar que nuestras palabras y actitudes quiten la ira, en lugar de aumentarla.",
+            "<b>No des lugar al diablo:</b> La persona iracunda y rencorosa le abre una gran puerta al adversario. Éste ya no atacará desde afuera, sino desde dentro.",
+            "<b>Restituye lo que hacías mal:</b> \"El que hurtaba, no hurte más, sino trabaje, haciendo con sus manos lo que es bueno, para que tenga qué compartir con el que padece necesidad\". Hoy tienes la oportunidad de ser una nueva criatura, determínate no solo a dejar de hacer lo malo que hacías, sino a hacer todo lo contrario para restituir aquello que habías dañado con tus malas acciones.",
+            "<b>Cuida tu boca:</b> \"Ninguna palabra corrompida salga de vuestra boca, sino la que sea buena para la necesaria edificación, a fin de dar gracia a los oyentes\". Toda palabra negativa, o de queja, viene a ser como un río contaminado. Cuando el pueblo de Israel estaba en el desierto con deseos de beber agua, no pudo hacerlo porque ésta estaba amarga. Mas al arrojar el árbol en ella, tal como Dios lo había indicado, las aguas fueron endulzadas y desapareció el veneno. Del mismo modo, si el árbol de la Cruz está en nuestra vida, cada palabra que sale de nuestros labios será un manantial de agua viva.",
+            "<b>Ten en cuenta al Espíritu Santo:</b> \"Y no contristéis al Espíritu Santo de Dios, con el cual fuisteis sellados para el día de la redención\". El Espíritu Santo ha venido a morar en tu vida, pero Él no quiere ser tratado como si no existiera. La indiferencia y liviandad espiritual hacen que Él se entristezca, y la luz de bendición, por esta causa, puede llegar a desaparecer.",
+            "<b>Cuida tu temperamento:</b> \"Quítense de vosotros toda amargura, enojo, ira, gritería, maledicencia, y toda malicia. Antes, sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo\". Es necesario que le entregues el control de tu temperamento y de tus emociones al Espíritu Santo. Permite que Él quite de ti todo lo que impida que se manifieste el carácter de Dios en ti."
+          ]
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El físico alemán Albert Einstein dijo en una ocasión: \"No podemos resolver problemas pensando de la misma manera que cuando los creamos\". Para andar en la nueva vida que Dios nos ofrece no podemos tener los mismos pensamientos, hábitos y actitudes que teníamos antes. Todo en nuestro interior debe renovarse. Aunque el espíritu de rebeldía fue quitado mediante la Cruz del Calvario, debe haber un esfuerzo de nuestra parte por liberarnos de aquellos hábitos que nos mantuvieron ligados a un pasado de miseria por causa de la maldad, y por renovar día a día nuestra intimidad con Dios y con Su Palabra."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Ora basado en Efesios 4:22-32, haz de este pasaje una realidad en tu corazón. Exprésale a Dios todo lo que anhelas cambiar en tu vida. Escribe brevemente qué piensas que debes desechar de tu vida, basado en este pasaje. Puedes utilizar la siguiente oración como referencia: Gracias Señor porque toda mi vieja naturaleza quedó clavada en la Cruz del Calvario. A partir de hoy desecho la ira, el enojo, la mentira y los actos deshonrosos. Perdóname si he hablado cosas necias, y ayúdame todos los días a alegrar tu corazón. Te amo Señor y oro en el nombre de Jesús, Amén."
+      ],
+      "recuerda": "La única manera de lograr ser libres es renovando la mente por medio de la Palabra de Dios.",
+      "estudia": [
+        "Salmos 88",
+        "Salmos 89",
+        "1 Corintios 4",
+        "1 Corintios 5",
+        "1 Corintios 6"
+      ]
+    },
+    {
+      "dia_id": 46,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 46 <span style='color:#00A884'>DECÍDETE A DEPENDER TOTAL DE DIOS</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El pueblo de Israel salió de Egipto en victoria y esto fue motivo de una gran celebración para quienes por cuatrocientos años habían vivido en cautiverio toda su vida. Si bien Faraón pensó en destruirlos a todos, al extender Moisés la vara frente al mar Rojo, éste se abrió en dos y el pueblo cruzó al otro lado por lo seco. Fue realmente un hecho portentoso realizado por Dios. De igual manera, Él ha liberado tu vida del cautiverio, pero aún desea mostrarte grandes maravillas."
+        },
+        {
+          "tipo": "subtitulo",
+          "contenido": "El Señor es tu fortaleza (Salmo 27:2)"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El nuevo creyente debe aprender a depositar toda su fuerza en Dios, pues esto le dará el ímpetu que le ayudará a culminar con éxito su carrera. El ímpetu es el impulso, la vehemencia que nos hace desplazar hacia adelante con gran intensidad y fuerza, teniendo la confianza de que Dios nos sustentará para no desmayar en el camino. Así como el atleta que se posiciona en la línea de partida y se concentra en la meta pintando cuadros de cómo logrará la victoria sin permitir que ningún pensamiento negativo le quite las fuerzas, nosotros no podemos iniciar la carrera aceptando pensamientos de fracaso, o recordando aquello que fue nuestra debilidad, sino que debemos saber que ahora todo es diferente, pues tenemos el respaldo de Dios y Él nos ayudará a obtener la victoria."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El pueblo de Israel pudo entonar un cántico de júbilo, porque ellos mismos vieron cómo Dios estaba ayudándoles en esta nueva etapa de sus vidas. Los israelitas habían vivido bajo la opresión de sus adversarios los egipcios, verdugos implacables que los maltrataron con crueldad y sin misericordia, mas ahora veían a todos sus opresores destruidos por el poder divino. De la misma manera en que los egipcios no mostraron misericordia, tampoco alcanzaron la misericordia divina; sino que perecieron sin haber habido quién los ayudara (Éxodo 14; 15:1-21)."
+        },
+        {
+          "tipo": "subtitulo",
+          "contenido": "El Señor te da fuerzas en tu debilidad"
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "box_gray",
+          "contenido": "\"Su fuerza se perfecciona cuando la nuestra desaparece. Él nos cargará cuando no podamos continuar. Levantados por Su poder los débiles se hacen fuertes. Su fuerza es perfecta\".\n<b>Jerry Salley & Steven Curtis Chapman</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En su primera carta a los corintios, Pablo dice: \"Se siembra en deshonra, resucitará en gloria; se siembra en debilidad, resucitará en poder\" (1 Corintios 15:43). Esta declaración nos lleva a entender que para que una debilidad se transforme en una fortaleza, se debe sembrar, esto es, desprenderse de ella y depositarla al pie de la Cruz, para que la muerte de Jesús la absorba."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando esto suceda, experimentaremos que el mismo poder que resucitó a Jesús de entre los muertos, nos vivificará y nos levantaremos con la misma fuerza que Él. No sentiremos ningún temor de avanzar porque sabemos que toda nuestra debilidad ya fue doblegada por Jesús de Nazaret en la Cruz. El escritor a los hebreos, refiriéndose a los héroes de la fe, dijo: \"...apagaron fuegos impetuosos, evitaron filo de espada, sacaron fuerzas de debilidad, se hicieron fuertes en batallas, pusieron en fuga ejércitos extranjeros\" (Hebreos 11:34, énfasis añadido)."
+        },
+        {
+          "tipo": "subtitulo",
+          "contenido": "El Señor está contigo"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En todo comienzo se requiere que la debilidad sea transformada en una poderosa fuerza de conquista. Encontramos uno de los grandes ejemplos al respecto en la vida de Gedeón. El Señor se le apareció y le dijo: \"Jehová está contigo, varón esforzado y valiente\" (Jueces 6:12). Esto produjo un impacto muy fuerte en la mente de este hombre, quien llegó a preguntarse: ¿Cómo Dios puede contar conmigo si toda mi familia me ha rechazado? Además de esto, la suya era una de las familias más pobres de Israel. Gedeón pensó que Dios se estaba burlando de él, porque en su familia todos le habían dado la espalda."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Sin embargo, a través del ángel, Dios le confirmó que estaba con él. El ángel no le dijo a Gedeón, \"Jehová estuvo contigo\", sino que le habló en presente: \"Jehová está contigo\". Así como a Gedeón, hoy el Señor te está diciendo: \"No me importa tu pasado, a partir de ahora Yo estoy contigo\". Gedeón era débil, insignificante, no tenía ningún valor para sí mismo o para los demás, y fue un hombre rechazado por todos, pero la Palabra de Dios fue tan poderosa que transformó todas esas circunstancias."
+        }
+      ],
+      "vive_la_leccion": [
+        "Permite que el Salmo 27 sea parte de tu vida. Ten un tiempo de oración usando las palabras del salmista y creyendo que a medida que lo haces, la fe se fortalece dentro de ti: Jehová es mi luz y mi salvación; ¿de quién temeré? Jehová es la fortaleza de mi vida; ¿de quién he de atemorizarme? Cuando se juntaron contra mí los malignos, mis angustiadores y mis enemigos, para comer mis carnes, ellos tropezaron y cayeron. Aunque un ejército acampe contra mí. No temerá mi corazón; aunque contra mí se levante guerra, Yo estaré confiado. Una cosa he demandado a Jehová, ésta buscaré; que esté yo en la casa de Jehová todos los días de mi vida, para contemplar la hermosura de Jehová, y para inquirir en su templo."
+      ],
+      "recuerda": "El éxito de tu vida cristiana se basa en que puedas depender de Dios a diario.",
+      "estudia": [
+        "Salmos 90",
+        "Salmos 91",
+        "Romanos 92",
+        "1 Corintios 7",
+        "1 Corintios 8"
+      ]
+    },
+    {
+      "dia_id": 47,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 47 <span style='color:#00A884'>DECÍDETE A DEPENDER TOTAL DE DIOS</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando el ángel apareció ante Gedeón, no sólo le dijo: \"Jehová está contigo\", sino que agregó: \"Varón esforzado y valiente\". Gedeón al oírlo no podía creerlo, pues él de esforzado no tenía nada, ya que su único esfuerzo era ocultar el trigo para que los madianitas no se lo llevaran. ¿Dónde estaba su valor? ¡Si vivía escondido por miedo a sus enemigos! Pero el Señor llamó \"Varón esforzado y valiente\" a alguien que había perdido la fuerza de conquista cuando su familia lo rechazó, a alguien sin ánimo de enfrentar al enemigo, porque era un ejército muy numeroso."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando Dios pone Sus ojos en nosotros, no mira nuestro pasado, los fracasos, las circunstancias. Dios siempre ve el propósito que Él ha trazado para nosotros y eso cambia nuestro destino."
+        },
+        {
+          "tipo": "subtitulo",
+          "contenido": "Creyendo en el propósito de Dios"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "¿Qué hizo que las palabras del ángel se hicieran realidad en la vida de Gedeón? El hecho de que él creyera en esas palabras. Gedeón no las tomó a la ligera, ni renunció a ellas, sino que las aceptó con todo el corazón y, cuando logras creer de corazón, suceden milagros."
+        },
+        {
+          "tipo": "cita_biblica",
+          "contenido": "\"Ve con esta tu fuerza, y salvarás a Israel de la mano de los madianitas...\" (Jueces 6:14)"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Es interesante que este pasaje dice: \"Ve con esta tu fuerza...\", en otras palabras, sería: \"Con esta Mi fuerza que he depositado dentro de ti, salvarás a Israel\". No es por nuestra fuerza que obtenemos la victoria, pues sabemos que cuando hacemos algo usando nuestras fuerzas, Dios respeta nuestra decisión de hacerlo solos y Su fuerza no se manifiesta; mas cuando el ángel dijo \"con esta tu fuerza...\" estaba orientándolo para que diera lugar en su vida a toda la fuerza de Dios. Esto es lo que algunos identifican como la unción de Dios."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Señor también le dijo, \"¿No te envío Yo?\" (Jueces 6:14b). Ser enviado por Dios significa tener todo Su respaldo, como cuando un embajador es enviado a una misión en otro país. Dios decretó que aquel a quien Él envía, Él mismo lo respalda. Y nosotros fuimos enviados por el Señor. El predicador Henry Ward Beecher enseñaba que \"la fuerza de un hombre consiste en descubrir el camino en el cual Dios está andando e ir por ese mismo camino\"."
+        },
+        {
+          "tipo": "subtitulo",
+          "contenido": "Conquistando la debilidad"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cada persona sabe cuál ha sido su debilidad personal. Esta muchas veces no permite que la unción de Dios fluya plenamente en nuestra vida. A continuación, encontramos varias de las debilidades más comunes que debemos echar fuera para vivir una vida de conquista:"
+        },
+        {
+          "tipo": "lista_bullets",
+          "contenido": [
+            "<b>El temor:</b> es el mayor enemigo de la unción. Es un predicador del infierno que se ubica al lado de la persona y, cuando en el corazón quiere dar un paso hacia la conquista, le dice: \"no puedes hacerlo\". Es aquel que pronuncia un argumento del pasado y dice: \"yo conozco tu vida\". Sin embargo, cuando ese ataque venga a tu mente, debes decir: \"A partir de ahora, Dios está conmigo y Su fuerza es mi fuerza\", esto es lo que marca la diferencia. Todo aquello nos sucedió antes porque Dios no estaba con nosotros y todo lo que lo hacíamos en nuestras fuerzas. Ahora puedes decirle al temor: \"te reprendo y te vas de mi vida en el Nombre de Jesús\". Al temor hay que enfrentarlo, no huirle. Gedeón vivió huyendo, pero debió enfrentar aquello que más temía. Hoy puedes derrotar lo que temías porque ya no estás solo, ahora Dios está contigo.",
+            "<b>La inferioridad:</b> es el espíritu que te hace sentir incapaz, sin valor y sin importancia. Este espíritu controló por un tiempo a Gedeón. Pero hoy debes saber que Dios te valora y que eres Su hijo. Tu vida es tan valiosa, que Dios mismo, hecho carne, derramó cada gota de Su sangre por ti.",
+            "<b>El negativismo:</b> es un espíritu que controla los pensamientos y hace ver la adversidad más grande de lo que verdaderamente es. Cuando la persona está dispuesta a conquistar algo, inmediatamente el negativismo susurra: \"no puedes porque es algo muy grande\", a lo que esa persona responde: \"Si, no lo había tenido en cuenta\" y baja la cabeza y se hace a un lado. Para vencer el negativismo, debemos apropiarnos de la promesa que fue dada a Gedeón: \"ve con esta tu fuerza\". Aceptar que la fuerza de Dios es tu fuerza, es la única manera de conquistarlo todo. ¿Esa adversidad será más grande que Dios? ¿Tendrá más fuerza que Él? Alguien dijo alguna vez, \"Dios y yo somos mayoría\" y, en efecto, cuando uno tiene la fuerza de conquista que viene de Dios, no hay desafíos que no se puedan alcanzar, no hay muralla que no pueda derribarse, no hay ejército que no se pueda vencer. Todo es posible porque tienes la fuerza de Dios en tu interior. Dios no requirió mayor cosa de Gedeón, sino su disposición: después de que se dispuso, Gedeón pudo ser un espectador de lo que Dios haría."
+          ]
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Confiesa las siguientes frases en voz alta: A partir de ahora sé que Dios está conmigo y acepto que Su fuerza es mi fuerza. • Soy tan valioso que Dios pagó el precio más alto, dio Su vida por mí."
+      ],
+      "recuerda": "Cuando Dios me mira, ve el propósito que ha trazado para mí y eso cambia mi destino.",
+      "estudia": [
+        "Salmos 93",
+        "Salmos 94",
+        "Salmos 95",
+        "1 Corintios 9",
+        "1 Corintios 10"
+      ]
+    },
+    {
+      "dia_id": 48,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 48 <span style='color:#00A884'>DECÍDETE A OBTENER LA VICTORIA</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Gedeón no hizo nada extraordinario para alcanzar la victoria. Sólo obedeció y creyó la Palabra. ¿Qué hizo? Por mandato de Dios, escogió trescientas personas para derrotar a un ejército tan numeroso como la arena del mar. ¿Qué armas usó? Nada especial, sino una vasija de barro vacía, una antorcha y una trompeta. Dios toma decisiones que a simple vista parecen extrañas, pero siempre dan buenos frutos."
+        },
+        {
+          "tipo": "relato_ejemplo",
+          "contenido": "En una oportunidad, durante un evento evangelístico del ministerio de Billy Sunday, un niño con discapacidad mental venía fielmente cada noche a cantar en el coro. \"Joey no era muy brillante\", decía Homer Rodeheaver, el conocido líder de alabanza de ese ministerio, \"pero nunca faltaba a nuestras reuniones y nunca se iba sin despedirse de mí. A veces me avergonzaba por la manera en que siempre estaba detrás mío, y deseaba en secreto que se fuera\". Luego, una noche vino un hombre a hablar con Rodeheaver y le dijo: \"Gracias por ser tan amable con mi hijo Joey. Él tiene una discapacidad mental, pero nunca ha disfrutado algo tanto como cantar en el coro. Trabajó duro haciendo tareas sencillas para algunas personas para poder contribuir con las ofrendas. También logró convencer a mi esposa y otros cinco niños que vinieran a esta campaña evangelística, y todos recibieron a Cristo. Anoche su abuelo de 75 años, ateo de toda la vida, fue salvo; esta noche su abuela también dio el paso. ¡Ahora toda nuestra familia se ha convertido! Joey fue uno de los siervos fieles de Dios\"."
+        },
+        {
+          "tipo": "subtitulo",
+          "contenido": "¿Qué significan estas armas?"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La vasija de barro vacía representa nuestra debilidad, el hecho de que no tenemos nada; el barro simboliza nuestra vida. Dios quiere vasijas vacías, no quiere nada de nuestra fuerza. Una vasija vacía es una vida quebrantada. —La vasija vacía es la persona que renuncia a su sabiduría y deja que Dios lo quebrante. —La antorcha significa la llama del Espíritu y la llama de la Palabra, que es la fuerza de Dios iluminando nuestra vida. La trompeta representa las proclamaciones que hacemos, porque a través de las palabras se proclaman las verdades divinas."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Gedeón dijo: \"Miradme a mí, y haced como hago yo\" (Jueces 7:17). El secreto de la victoria para Gedeón estaba en que todos sus soldados tuvieran un mismo sentir y hablaran el mismo lenguaje. Pero también estuvo en esperar el tiempo de Dios para llevar a cabo su plan. Cuando éste llegó, actuaron y obtuvieron la victoria. Esperaron la medianoche, el cambio de guardia, sonaron las trompetas, quebraron las vasijas, y gritaron \"por la espada de Jehová y de Gedeón\" (Jueces 7:20b). El Espíritu Santo usó esta proclamación para desbaratar el ejército enemigo, se mataron entre ellos porque hubo gran confusión y Gedeón salió victorioso."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Tal vez al mirar tu pasado encuentres una cadena de rechazos, sueños que se desvanecieron y nunca se realizaron, proyectos inconclusos, anhelos que no pasaron de ahí, pero el Señor hoy te dice: \"No importa tu pasado, a partir de ahora Yo estoy contigo\". Esto marca la diferencia, todo cambia cuando Dios llega a tu vida. Rinde hoy tu debilidad al pie de la Cruz y verás de qué manera el Señor la transforma en una fortaleza."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Vasija vacía: representa nuestra debilidad, el hecho de que no tenemos nada. ¿Qué debilidad decides entregarle a Dios hoy?",
+        "2. Antorcha: representa la llama del Espíritu y la llama de la Palabra. Escribe una promesa específica que hayas recibido de parte de Dios para tu vida.",
+        "3. Trompeta: representa la proclamación. Determínate a compartir con otros el mensaje de la fe. Piensa en una persona a la cual le puedas hablar de Jesús en esta semana."
+      ],
+      "recuerda": "Obtendré la victoria porque Él transforma mi debilidad en fortaleza.",
+      "estudia": [
+        "Salmos 96",
+        "Salmos 97",
+        "Salmos 98",
+        "Salmos 99",
+        "1 Corintios 11",
+        "1 Corintios 12"
+      ]
+    },
+    {
+      "dia_id": 49,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 49 <span style='color:#00A884'>DECÍDETE A OBTENER LA VICTORIA</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Era la última noche que Jesús compartía con Sus discípulos antes de ser crucificado. Sabía que ese momento iba a ser grabado en sus corazones y que perduraría hasta nuestros días. Les habló de muchas cosas importantes, pero llegó un momento en que hizo algo inesperado. Se quitó Su manto, buscó una toalla y comenzó a lavar los pies de Sus discípulos. Para ellos fue algo sorprendente. Habían visto todo el poder de Dios manifestarse en Él, vieron cómo los espíritus inmundos quedaban impotentes ante Su presencia e incluso cómo las fuerzas de la naturaleza estaban sujetas a Él. No obstante, de repente, ese maravilloso ser estaba frente a ellos, sobre Sus rodillas, haciendo el trabajo que normalmente debería de hacer un sirviente. Atónitos, se miraban unos a otros sin saber qué decir o pensar."
+        },
+        {
+          "tipo": "cita_biblica",
+          "contenido": "¿Sabéis lo que os he hecho? Vosotros me llamáis Maestro, y Señor; y decís bien, porque lo soy. Pues si yo, el Señor y el Maestro, he lavado vuestros pies, vosotros también debéis lavaros los pies los unos a los otros. Porque ejemplo os he dado, para que como yo os he hecho, vosotros también hagáis. (Juan 13:12b-15, énfasis añadido)"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Él, teniendo toda la autoridad, el poder y la posición para exigir ser servido (con justo derecho), tomó el lugar de un siervo. Si Jesús lo hizo, ¿acaso tendremos excusa para no hacer lo mismo?"
+        },
+        {
+          "tipo": "subtitulo",
+          "contenido": "El camino hacia arriba"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En muchas ocasiones los discípulos de Jesús discutían quién de ellos sería el más importante. En una ocasión, dos de ellos le pidieron a Jesús sentarse a Su lado en Su reino y los otros diez se molestaron cuando se enteraron de esta petición. Jesús aprovechó esta oportunidad para enseñarles un importante principio acerca de cómo llegar a la cima."
+        },
+        {
+          "tipo": "cita_biblica",
+          "contenido": "Sabéis que los gobernantes de las naciones se enseñorean de ellas, y los que son grandes, ejercen sobre ellas potestad. Mas entre vosotros no será así, sino que el que quiera hacerse grande entre vosotros será vuestro servidor, y el que quiera ser el primero entre vosotros será vuestro siervo; como el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos. (Mateo 20:25-28)"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "A pesar de que la humanidad ha llegado a un punto en que las personas abusan de los débiles para tener poder por medio de su fuerza, Jesús nos enseñó que no se trata de usar nuestra fuerza para maltratar al débil, sino que debemos entregarnos para servir a los demás y así seremos grandes. No somos fuertes para pasar por encima de los demás, sino para ayudar y sostener a los débiles (Romanos 15:1)."
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "box_gray",
+          "contenido": "Si hay algo en nosotros, no es nuestro; es un regalo de Dios. Y si es un regalo de Dios, es una deuda que le debemos completamente al amor. Esto es la ley de Cristo. Y si es una deuda que tenemos con el amor, debemos servir a otros, y no a nosotros mismos, con este regalo. Entonces mi conocimiento no es mío; les pertenece a los ignorantes y es la deuda que tengo con ellos. Mi sabiduría pertenece a los necios, mi poder a los oprimidos. Así mi riqueza pertenece a los pobres, mi justicia a los pecadores... Es con todas estas cualidades que debemos levantarnos delante de Dios e intervenir a favor de aquellos que no las tienen, como si estuviéramos vestidos con la ropa de alguien más... Incluso debemos servir a los hombres frente a sus detractores y a quienes son violentos con ellos, con el mismo amor; porque fue lo que Cristo hizo por nosotros.\n<b>Martín Lutero</b>"
+        }
+      ],
+      "vive_la_leccion": [
+        "1. Jesús nos llamó a servir a las demás personas. Escribe cinco maneras reales y prácticas en que puedes servir en diferentes lugares y comprométete a hacerlas.",
+        "En mi casa (A mi familia): Lavar la loza todas las noches.",
+        "En mi trabajo o lugar de estudio (A mis compañeros): Asegurarme que la cafetera siempre esté llena.",
+        "En la iglesia (A mis líderes, consiervos, discípulos): Llevar a mi discípulo a la casa en mi carro."
+      ],
+      "recuerda": "Seguiré el ejemplo de Jesús y serviré a las demás personas.",
+      "estudia": [
+        "Salmos 100",
+        "Salmos 101",
+        "Salmos 102",
+        "1 Corintios 13",
+        "1 Corintios 14"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "semana": 1,
+  "titulo_semana": "APRENDIENDO DE LOS ERRORES",
+  "dias": [
+    {
+      "dia_id": 1,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 1 <span style='color:#00A884'>UN NUEVO DÍA</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_italico",
+          "contenido": "<i>Henry Ford fue despedido de su primer trabajo y fracasó con sus dos primeras empresas antes de tener éxito con Ford Motor Company. Beethoven sostenía el violín de una manera inadecuada y prefería tocar sus propias composiciones en vez de mejorar su técnica. Su profesor lo llamó \"un compositor sin esperanza\". Walt Disney fue despedido por un editor de noticias porque \"le faltaba imaginación y no tenía ideas originales\". También se dice que fue rechazado cientos de veces mientras buscaba inversionistas para su proyecto de Disneylandia. Albert Einstein no habló fluidamente hasta que tuvo siete años. Uno de sus maestros lo describió como \"mentalmente lento, asocial y navegante a la deriva de sus sueños tontos\" y fue rechazado por la Universidad de Berna cuando adjuntó su artículo de la teoría de la relatividad a su solicitud para ser maestro.</i>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Un factor común en estos cuatro personajes es que ellos nunca pensaron que era tarde para volver a comenzar, perseveraron en sus sueños y no permitieron que las circunstancias marcaran su futuro. Hoy en día, Ford es una de las empresas automotrices más importantes del mundo; las composiciones de Beethoven son reconocidas como \"imposibles de superar\"; Albert Einstein es el padre de la Teoría de la Relatividad y es considerado el físico más influyente del Siglo XX; y Disneylandia ha hecho que niños y grandes vuelvan a soñar. No importa qué tan dura haya sido la vida, hoy tienes la oportunidad de volver a comenzar. Ayer pudo ser tu último fracaso, hoy puede ser el inicio de una nueva historia de éxito."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En la Biblia encontramos la historia de un joven que aparentemente lo tenía todo. Un padre que lo amaba, un hogar donde vivir, y los recursos necesarios para vivir una vida estable. Sin embargo, llegó un punto en el que este joven se aburrió con la vida que llevaba. Se aburrió de ver las mismas caras todos los días, de hacer lo mismo, y quiso explorar cosas diferentes, así que tomó la decisión de pedirle a su padre la parte de su herencia, sus recursos, y salió en búsqueda de su propósito, quería saber el porqué de su existencia en la tierra."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Desde el momento en que el Hijo Pródigo salió de su casa, comenzó a transitar una senda desconocida, la cual lo llevó a una provincia muy distante de su hogar. En este nuevo lugar sus jardines eran de rosas, detrás de sus muros sólo se hallaban la miseria, la enfermedad y el dolor."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El apóstol Juan habla de tres espejismos que enceguecen a muchas personas: los deseos de la carne, los deseos de los ojos, y la vanagloria de la vida (1 Juan 2:16). Estos se pueden comparar con desiertos disfrazados de oasis: muestran una falsa realidad, vendiendo los placeres del mundo como algo que puede traer plenitud, pero al final, el resultado será una vida frustrada, sin sueños ni esperanza. Juan da a entender que estas características son marcas del mundo y que las tales no provienen del Padre."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Lo que aparentemente era un jardín de rosas se convirtió en un estanque de fango donde los cerdos habitaban."
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "emerald_center",
+          "contenido": "<i>\"Hay camino que al hombre le parece derecho; pero su fin es camino de muerte\".</i>\n<b>(Proverbios 14:12)</b>"
+        },
+        {
+          "tipo": "pregunta_central",
+          "contenido": "¿Acaso he estado por el camino errado?"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Hoy es la oportunidad de examinarte y de ser honesto contigo mismo. El Hijo Pródigo, en medio de su profunda aflicción, vio cómo un rayo de luz iluminó su entendimiento. Fue cuando en el reino espiritual se vislumbraron cuatro preciosas oportunidades que no solamente le devolverían la vida, sino que le permitirían recuperar todo lo que había perdido."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. ¿Qué cosas nuevas te gustaría aprender?",
+        "2. ¿Conoces a alguien que haya aprendido algo (idioma, deporte, música, etc.) cuando las personas de su edad no lo hacen?",
+        "3. Busca en un diccionario y anota el significado de las siguientes palabras:\n<b>Decisión:</b>\n<b>Cambio:</b>",
+        "4. Si pudieras escoger algo para cambiar en tu vida, ¿qué sería?\nSi no puedes cambiarlo, ¿qué piensas que Dios puede hacer para cambiar tu historia?"
+      ],
+      "recuerda": "No importan los errores, siempre hay una nueva oportunidad; nunca es tarde para volver a empezar.",
+      "estudia": [
+        "Salmos 1",
+        "Salmos 2",
+        "Salmos 3",
+        "Proverbios 1",
+        "Juan 1"
+      ]
+    },
+    {
+      "dia_id": 2,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 2 <span style='color:#00A884'>OPORTUNIDAD DE UN ENCUENTRO</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "frase_inicial",
+          "contenido": "<i>\"Eres una persona que tiene alma, cuerpo y mente; nunca encontrarás gozo interno, paz, perdón, ni sentido de seguridad con Dios, hasta que tu alma esté satisfecha; y tu alma no puede estar satisfecha mientras estés apartado de Dios\".</i>\n<b>Billy Graham</b>"
+        },
+        {
+          "tipo": "lista_pasos",
+          "contenido": [
+            "1. \"Nuestra decisión hizo que nos separáramos de Dios\".",
+            "2. \"Ningún puente llega hasta Dios... A excepción de uno\".",
+            "3. \"Dios ha provisto el único camino... Cada persona debe tomar una decisión\".",
+            "4. \"¿DE QUÉ LADO ESTÁS?\"."
+          ]
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Como seres humanos fuimos creados con la capacidad de escoger. Cada día que vivimos es fruto de las decisiones que tomamos. El Hijo Pródigo tomó malas decisiones, y las consecuencias de esas malas decisiones lo llevaron a anhelar un cambio. Se encontró frente a una nueva oportunidad -volver a empezar-. No era fácil para él, pues significaba humillarse, agachar la cabeza y depender de la misericordia de su padre. Mas su anhelo por lo nuevo lo llevó a tomar su mejor decisión: decirle Sí a un encuentro con su padre."
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "emerald_center",
+          "contenido": "<i>\"Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi padre tienen abundancia de pan, y yo aquí perezco de hambre! Me levantaré e iré a mi padre\".</i>\n<b>(Lucas 15:17-18a)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El joven de la parábola quería manejar su vida a su manera, igual que muchos jóvenes que hoy en día permiten la rebeldía en sus corazones y piensan que someterse a la autoridad y a la disciplina del hogar es coartar su libertad. Creen que pueden ser los artífices de sus propios destinos y que sus padres nunca podrán ser mejores que ellos en cuanto a la manera de administrar sus vidas."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Esto fue exactamente lo que le aconteció a este joven. Tuvo la osadía de decirle a su padre: \"Dame la parte de los bienes que me corresponde\" (Lucas 15:12). Él no discutió con su hijo, simplemente le entregó lo que éste le pidió. Desde el momento en que el joven partió de su casa, cada paso que dio, no sólo lo alejaba más de su padre, sino que lo fue conduciendo a un completo desierto. Todo lo que él en un instante poseyó, se esfumó más rápido que una ilusión, lo que lo llevó a encontrarse en total abandono y carencia absoluta hasta de los recursos más elementales:"
+        },
+        {
+          "tipo": "lista_bullets",
+          "contenido": [
+            "Se fue lejos a una provincia apartada.",
+            "Allí desperdició sus bienes viviendo perdidamente.",
+            "Lo malgastó todo."
+          ]
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Con sus grandes esfuerzos, el único trabajo que consiguió fue en una hacienda para apacentar cerdos. En medio de lo crítico de su situación, este hijo hizo un paralelo entre su condición actual y la vida tan diferente que había tenido en su hogar. Comprendió que cualquier trabajador en la casa paterna gozaba de abundancia de pan, mientras que él estaba a punto de morir de hambre. Esta reflexión trazó el camino que propició el encuentro con su padre; a pesar de las malas decisiones que había tomado, estaba confiado y seguro de que su padre lo recibiría y le abriría nuevamente las puertas de su casa, aunque fuera como uno de sus jornaleros. ¡Qué bueno que este joven recapacitó a tiempo!"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Para un judío no podía haber un trabajo peor que éste, ya que ellos consideran a los cerdos como animales inmundos. Que el Hijo Pródigo aceptara este trabajo indica que verdaderamente había tocado fondo."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. ¿Hay algo en tu vida que hayas perdido por tomar malas decisiones y que quisieras recuperar?",
+        "2. Investiga qué significa \"humillarse delante de Dios\" Puedes utilizar algunos recursos como diccionarios, referencias Bíblicas, o también puedes preguntarle a tu maestro.",
+        "3. Así como este joven se humilló para volver a su padre, la Biblia dice que Dios nunca desprecia al corazón contrito y humillado (Salmos 51:17). Separa un tiempo en este día para humillarte delante de Dios y anhelar reconciliarte con Él."
+      ],
+      "recuerda": "Tenemos la oportunidad de regresar a los brazos de Dios. Pero hacerlo es una decisión personal.",
+      "estudia": [
+        "Salmos 4",
+        "Salmos 5",
+        "Salmos 6",
+        "Proverbios 2",
+        "Juan 2",
+        "Juan 3"
+      ]
+    },
+    {
+      "dia_id": 3,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 3 <span style='color:#00A884'>¿SERÁ TARDE PARA LA RECONCILIACIÓN?</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Según el Diccionario de la Real Academia de la Lengua Española, la palabra <b>\"reconciliación\"</b> significa \"volver a las amistades, o atraer y acordar los ánimos desunidos\", es decir, se refiere a la restauración de las relaciones. Cuando Dios nos creó, nos hizo con la necesidad de dar y recibir amor. Lo que Él más anhela de la humanidad es una amistad genuina, no solo con Él, sino de cada quien, con su prójimo, razón por la cual Dios diseñó un plan: pensó en el matrimonio y en la familia. Pero por causa de la desobediencia de Adán, este plan se fracturó, y en su lugar entraron la rebeldía y el egoísmo."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Sin embargo, el deseo de Dios es que haya armonía plena, que podamos reconciliarnos con Él y también con las personas que están a nuestro alrededor."
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "emerald_center",
+          "contenido": "<i>\"Me levantaré e iré a mi padre y le diré: Padre, he pecado contra el cielo y contra ti\"</i>.\n<b>(Lucas 15:18)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Este joven tuvo la firme determinación de confesar sus pecados, aceptando la responsabilidad de ellos, pero, a la vez, procurando alcanzar misericordia. Como dijo el proverbista: \"El que encubre sus pecados no prosperará; más el que los confiesa y se aparta alcanzará misericordia\" (Proverbios 28:13). Al respecto el Apóstol Juan dijo: \"Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad\" (1 Juan 1:9). Al reflexionar, este joven pensó decirle a su padre: \"...he pecado contra el cielo y contra ti\" (Lucas 15:18)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando alguien peca y ofende a Dios, ofende también al prójimo. La confesión es el resultado de un corazón arrepentido que sabe que se desvió de la ruta y que decide dar un viraje para regresar a la senda correcta; momentos como estos son los que definen nuestro futuro, son momentos cruciales."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La palabra <b>\"crucial\"</b> viene de cruz, y no es casualidad que ésta tenga dos maderos: uno vertical y otro horizontal. El tronco vertical nos habla acerca de poner nuestros ojos en Dios; el horizontal nos habla de una mirada a la necesidad del prójimo. La Cruz reconcilia al ser humano con Dios, y también le ayuda a restaurar la relación con su prójimo. Puedo decir que la mejor medicina que existe en este mundo es el perdón que recibimos a través de la Cruz."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Apóstol San Pablo dijo: \"Porque el amor de Cristo nos constriñe, pensando esto: que, si uno murió por todos, luego todos murieron; y por todos murió, para que los que viven, ya no vivan para sí, sino para aquel que murió y resucitó por ellos\" (2 Corintios 5:14-15)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Hay infinito poder en la Cruz del Calvario, ésta se convirtió en la única puerta que reconcilia al hombre con Dios."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando la primera pareja pecó, fue por causa de la desobediencia a lo que el Señor les había dicho: \"De todo árbol del huerto podrás comer; más del árbol de la ciencia del bien y del mal no comerás; porque el día que de él comieres, ciertamente morirás\" (Génesis 2:16-17). Por no obedecer, tuvieron que abandonar el paraíso, lo perdieron todo y tuvieron que enfrentar un mundo que no conocían."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Sin embargo, prácticamente cuatro mil años después se plantó otro árbol, este árbol es la Cruz del Calvario y su fruto es la vida y la vida en abundancia."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "A través de la Cruz, Dios también nos dio la oportunidad de reconciliarnos con las personas que están a nuestro alrededor. En el momento en que Jesús les enseñó a orar a sus discípulos, el único comentario que Jesús hizo fue con relación al perdón, cuando dijo: \"Porque si perdonáis a los hombres sus ofensas, os perdonará también a vosotros vuestro Padre celestial; más si no perdonáis a los hombres sus ofensas, tampoco vuestro Padre os perdonará vuestras ofensas\" (Mateo 6:14-15)."
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "emerald_center",
+          "contenido": "<i>\"Perdonar es dejar libre a un prisionero y descubrir que ese prisionero eras tú\"</i>.\n<b>Lewis Smedes</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Dando a entender que la mejor medicina para el ser humano es el perdón, tanto para quienes lo dan como para quienes lo reciben. Las cadenas más fuertes las rompe el perdón. Las puertas más seguras las abre el perdón. Las murallas más gruesas las derriba el perdón. No hay nada que se compare con el perdón, y la mejor manera de alcanzar y otorgar el perdón es a través de la Cruz."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Recuerda que la Cruz tiene dos maderos, uno horizontal y otro vertical. El vertical representa la reconciliación entre Dios y el hombre, y el horizontal nos permite alcanzar reconciliación con nuestros hermanos. ¡La obra de la Cruz es completa!"
+        }
+      ],
+      "vive_la_leccion": [
+        "1. La mejor medicina que existe en este mundo es el perdón que recibimos a través de la Cruz. Haz una lista de las personas a las que debas perdonar. En oración perdona a quienes te lastimaron y ofendieron.",
+        "2. ¿Cuáles crees que fueron los errores que cometió el Hijo Pródigo que lo mantuvieron alejado de su padre? ¿Te sientes identificado con alguno de ellos?"
+      ],
+      "recuerda": "La Cruz está compuesta por dos maderos, uno horizontal y otro vertical. El horizontal representa el perdón entre los hombres y el vertical, la reconciliación con Dios.",
+      "estudia": [
+        "Salmos 7",
+        "Proverbios 3",
+        "Juan 4"
+      ]
+    },
+    {
+      "dia_id": 4,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 4 <span style='color:#00A884'>OPORTUNIDAD DE REGENERACIÓN</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "emerald_center",
+          "contenido": "<i>\"Pero el padre dijo a sus siervos: Sacad el mejor vestido, y vestidle; y poned un anillo en su mano, y calzado en sus pies\"</i>.\n<b>(Lucas 15:22)</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "La ropa que una persona utiliza dice mucho sobre ella. Puede reflejar su personalidad, su oficio, su condición interna o externa o incluso su estado de ánimo. La famosa diseñadora estadounidense Rachel Roy dijo \"Un gran vestido te puede hacer recordar la belleza que hay en la vida\". Sin embargo, existen muchas personas que usen lo que usen no se sienten hermosas, esto se debe a que están llevando los vestidos espirituales incorrectos. Así como en lo natural, todos tenemos vestiduras espirituales que hermosean lo que somos y reflejan nuestra condición espiritual."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Gracias a que el joven de la parábola del Hijo Pródigo tomó la decisión correcta de regresar a su hogar, pudo recibir la sorpresa del gran recibimiento que había preparado su padre, quien ordenó a los siervos que cambiasen sus vestiduras viles por vestidos de gala. Esto es una alegoría de lo que el Señor Jesús hace con cada vida que ha decidido restaurar su relación con el Padre Celestial. La ropa del joven de esta parábola representa el mal uso que le hemos dado a la preciosa vida que Dios nos ha otorgado, esto es, permitiendo el pecado en nuestros corazones, el cual nos ha degradado y nos ha dejado también profundas heridas físicas y emocionales. Pero el padre, cuando vio la condición de su hijo, tuvo compasión de él y de inmediato pidió que cambiaran sus vestidos sucios, malolientes, y gastados, por ropas de gala."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El profeta Zacarías tuvo una visión del sumo sacerdote Josué, y dijo: \"Y Josué estaba vestido de vestiduras viles, y estaba delante del ángel. Y habló el ángel, y mandó a los que estaban delante de él, diciendo: Quitadle esas vestiduras viles. Y a él le dijo: Mira que he quitado de ti tu pecado, y te he hecho vestir de ropas de gala\" (Zacarías 3:3-4). Los harapos representan la vieja vida de pecado que fue completamente cambiada."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Hijo Pródigo llegó con vestiduras harapientas; no podía justificarse ante Dios por la clase de ropa que llevaba, pues esta ropa toda raída era la expresión de todo lo malo en lo que estuvo involucrado cuando se alejó de la casa de su padre. Es una muestra de cómo el amor de Dios es tan grande que quita las viejas vestiduras -nuestra naturaleza contaminada por el pecado-, para vestirnos con hermosas ropas de gala completamente nuevas, que representan la justificación: \"Al que no conoció pecado, por nosotros lo hizo pecado, para que nosotros fuésemos hechos justicia de Dios en él\" (2 Corintios 5:21)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Uno de los grandes deseos del patriarca Job fue la liberación de sus propios pecados, como él lo expresó: \"¿Y por qué no quitas mi rebelión, y perdonas mi iniquidad?\" (Job 7:21). Luego él mismo se responde: \"¿Y cómo se justificará el hombre con Dios?\" (Job 9:2)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El salmista David lo dijo de la siguiente manera: \"Ninguno de ellos podrá en manera alguna redimir al hermano, ni dar a Dios su rescate (Porque la redención de su vida es de gran precio, y no se logrará jamás)\" (Salmos 49:7-8)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Sin importar nuestros esfuerzos o buenas intenciones, la mancha del pecado es muy profunda y no podemos quitarla por nosotros mismos. Es una tarea que solo Dios puede hacer. Posteriormente el salmista dice: \"Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones. Como el padre se compadece de los hijos, se compadece Jehová de los que le temen\" (Salmos 103:12-13)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Señor a través del profeta Isaías dijo: \"... de balde fuisteis vendidos: por tanto, sin dinero seréis rescatados\" (Isaías 52:3)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Pablo animó a los corintios diciéndoles: \"Porque habéis sido comprados por precio; glorificad, pues, a Dios en vuestro cuerpo y en vuestro espíritu, los cuales son de Dios\" (1 Corintios 6:20). Jesús pagó el precio más alto que alguien pudiese pagar."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Hijo Pródigo fue transformado en cada área de su vida: fue restaurado a su lugar como hijo, sus vestiduras fueron cambiadas y recibió un anillo en su mano, el cual simboliza que le dieron nuevamente su autoridad."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. ¿Qué simbolizan los vestidos reales y qué los harapos? ¿Cuáles crees que estás vistiendo hoy?"
+      ],
+      "recuerda": "El amor de Dios restaura cada área de mi ser.",
+      "estudia": [
+        "Salmos 8",
+        "Salmos 9",
+        "Proverbios 4",
+        "Juan 5"
+      ]
+    },
+    {
+      "dia_id": 5,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 5 <span style='color:#00A884'>OPORTUNIDAD DE PROVISIÓN</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "emerald_center",
+          "contenido": "<i>\"Y traed el becerro gordo y matadlo, comamos y hagamos fiesta; porque este mi hijo muerto era, y ha revivido; se había perdido, y es hallado. Y comenzaron a regocijarse\"</i>.\n<b>(Lucas 15:23-24)</b>"
+        },
+        {
+          "tipo": "frase_inicial",
+          "contenido": "El doctor Derek Prince, hablando de la provisión, dice lo siguiente:\n<i>Un aspecto distintivo de Dios, como es revelado en La Biblia, es Su abundancia. Dios no es pobre. Él no es tacaño. Él no está limitado. Él es un Dios de abundancia. Su gracia es abundante. Su amor es abundante. Su provisión es abundante (...). La consecuencia del pecado, finalmente, es la miseria, la pobreza y la destitución. No hay abundancia en una vida de pecado. (...) Pero Dios nos ofrece perdón y provisión. Dios nos ofrece la oportunidad de reconciliarnos con Él, de recuperar aquello que había sido perdido y de obtener la provisión que necesitamos.</i>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En la historia del Hijo Pródigo en el capítulo 15 de Lucas podemos ver cómo el padre manda a traer el becerro gordo y pide que lo maten para hacer una gran fiesta de celebración. Esto nos habla de provisión."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "En la época del patriarca Abraham, Dios le habló, diciendo: \"Toma ahora tu hijo, tu único, Isaac, a quien amas, y vete a tierra de Moriah, y ofrécelo allí en holocausto sobre uno de los montes que yo te diré\" (Génesis 22:2). Abraham no discutió con Dios, sino que le obedeció inmediatamente. Al siguiente día tomó a su hijo, el asno, las provisiones, y se fue camino de tres días hasta llegar al Monte Moriah. Cuando estaban aproximándose al lugar indicado por Dios, su hijo pequeño lo detuvo y le dijo: \"Papi, ¿puedo preguntar algo?\". \"Claro\", contestó Abraham. \"He aquí el fuego y la leña; mas ¿dónde está el cordero para el holocausto?\" (Génesis 22:7b). Ese fue el momento más angustioso de la vida de Abraham, posiblemente guardó silencio, cerró sus ojos y elevó una plegaria diciendo: \"Dios, ayúdame, no sé qué responderle a mi hijo, ¿Cómo le voy a decir que él es el sacrificio? Señor, dame una palabra de sabiduría para responderle correctamente\". En ese momento, el patriarca recibe la más grandiosa revelación que alguien haya podido tener. Escuchó la voz del Señor diciéndole \"Jehová Jireh\", esto es, \"Dios proveerá\" (Génesis 22:8). Abraham sólo le dijo a su hijo, \"Jehová Jireh\"."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Cuando se encontraba en el momento de sacrificar a su hijo, Dios le habló, diciendo: \"Abraham, Abraham. Y él respondió: Heme aquí. Y dijo: No extiendas tu mano sobre el muchacho, ni le hagas nada; porque ya conozco que temes a Dios, por cuanto no me rehusaste tu hijo, tu único\" (Génesis 22:11-12)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Probablemente en ese momento Dios abrió los ojos de Abraham de una manera sobrenatural y lo llevó a tener la Revelación de la Cruz. A esto se refería Jesús cuando dijo a los judíos: \"Abraham vuestro padre se gozó de que había de ver mi día; y lo vio, y se gozó\" (Juan 8:56). El Patriarca entendió que toda la provisión de Dios estaba en ese Hijo que Él ofrendaría por la redención del mundo."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El Hijo Pródigo recibió todos los beneficios del padre, entre ellos el becerro gordo, que representa el Cristo que murió crucificado. Dios dio lo mejor que alguien hubiera podido dar; Él no entregó cualquier ofrenda, otorgó la mejor: \"Porque de tal manera amó Dios al mundo que dio a su hijo unigénito para que todo aquel que en él cree no se pierda mas tenga la vida eterna\" (Juan 3:16)."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Date la oportunidad de experimentar una vida sin precedentes con Jesús. Solo toma la decisión de asistir a esa cita con todo tu corazón, esa cita que tal vez por mucho tiempo has cancelado o postergado. Ahora es el tiempo. Cuando ya estés viviendo el maravilloso encuentro con Jesús, testifica a otros de los beneficios de Su Sacrificio en la Cruz."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. ¿Cuál fue la ofrenda que Dios nos dio, con la cual podemos estar seguros de que Dios siempre da lo mejor?",
+        "2. Busca los siguientes versículos bíblicos: Hageo 2:8, 2 Corintios 9:8 y Filipenses 4:19.",
+        "3. Según los versos anteriores ¿Qué puedes concluir con respecto a la provisión de Dios?"
+      ],
+      "recuerda": "Toda la provisión de Dios está en Jesús, que fue ofrendado por la redención del mundo.",
+      "estudia": [
+        "Salmos 10",
+        "Proverbios 5",
+        "Juan 6"
+      ]
+    },
+    {
+      "dia_id": 6,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 6 <span style='color:#00A884'>¿QUIÉN ES JESÚS?</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Hemos hablado de la gran oportunidad que tenemos para darle un giro a nuestra vida. La oportunidad de un encuentro con Jesús es lo más grandioso que alguien pueda experimentar. El historiador Philip Schaff, describe la unicidad del Salvador:"
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "box_gray",
+          "contenido": "<i>Este Jesús de Nazaret: sin dinero ni armas, conquistó más millones de personas que los que Alejandro Magno, César, Mahoma, y Napoleón; sin ciencia ni educación formal, logró llevar más luz a las cosas humanas y divinas que todos los filósofos y estudiosos combinados; sin la elocuencia de una universidad, Él habló palabras de vida como si nunca antes se hubiesen hablado, y éstas produjeron efectos que van más allá del alcance de cualquier orador o poeta; sin escribir una sola línea, Él logró poner en movimiento el mayor número de bolígrafos; y logró inspirar más sermones, discusiones, volúmenes, trabajos de arte y canciones de adoración, que todo un ejército de grandes hombres en este tiempo y en tiempo antiguo.</i>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Hoy, este Jesús que ha logrado cambiar y afectar millones de personas alrededor del mundo está esperando que abras la puerta de tu corazón para tomar Su lugar en tu vida. \"He aquí, yo estoy a la puerta y llamo; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo\" (Apocalipsis 3:20). La invitación está abierta para todo aquel que escuche este mensaje de esperanza y de fe tan real y tan distinto al de muchos hombres que han pretendido iluminar a la humanidad, al respecto un pensador anónimo intervino diciendo:"
+        },
+        {
+          "tipo": "lista_bullets",
+          "contenido": [
+            "Buda nunca afirmó ser Dios. Moisés nunca afirmó ser Jehová. Mahoma nunca afirmó ser Alá. Pero Jesús sí afirmó ser el verdadero Dios viviente.",
+            "Buda solo dijo: \"yo soy un maestro en búsqueda de la verdad\". Jesús dijo: \"Yo soy la Verdad\" (Juan 14:6).",
+            "Confucio dijo: \"nunca afirmé ser santo\". Jesús dijo: \"¿Quién podría acusarme de pecado?\" (Juan 8:46).",
+            "Mahoma dijo: \"A menos que Dios no arrojara su manto de misericordia sobre mí, no tengo esperanza alguna\". Jesús dijo: \"A menos que crean en Mí, ustedes morirán en su pecado\" (Juan 8:24)."
+          ]
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "No dejes pasar ni un día más. En este momento tómate un tiempo para orar a Dios y para anhelar como nunca antes tener un encuentro con Jesucristo. Si tal vez nunca has hecho una oración de fe, no te preocupes, es muy sencillo. La Palabra dice que \"...con el corazón se cree para justicia, pero con la boca se confiesa para salvación\" (Romanos 10:10). Lo más importante es creer. A medida que la fe en ti es activada, puedes dar el segundo paso, que es confesar con tu boca lo que ya creíste en tu corazón."
+        }
+      ],
+      "vive_la_leccion": [
+        "El evangelio consiste en creer en tres hechos históricos, descritos por el apóstol Pablo: \"Que Cristo murió por nuestros pecados, conforme a las Escrituras; y que fue sepultado, y que resucitó al tercer día, conforme a las Escrituras\" (1 Corintios 15:3-4).",
+        "Si crees de todo corazón en estos tres hechos puedes repetir esta oración y se abrirá la puerta a través de la cual Jesús entrará en tu vida y podrás conocerlo.",
+        "<b>ORACIÓN</b>\nSeñor Jesús: hoy reconozco que soy pecador, reconozco que Te necesito. Creo de todo corazón que diste Tu vida por mis pecados, que recibiste el castigo que era para mí y que fuiste enterrado, pero que también resucitaste y que vives para siempre. Perdona mis pecados, lávame con Tu Sangre preciosa. Hoy Te recibo como mi Señor y mi Salvador personal. Escribe mi nombre en el libro de la vida y no lo borres jamás. En Tu nombre oro. Amén."
+      ],
+      "recuerda": "No existe nada que pueda compararse con conocer a Jesús.",
+      "estudia": [
+        "Salmos 11",
+        "Salmos 12",
+        "Proverbios 6",
+        "Juan 7"
+      ]
+    },
+    {
+      "dia_id": 7,
+      "config": {
+        "alineacion_titulo": "center",
+        "sangria_parrafos": true
+      },
+      "titulo_enriquecido": "DÍA 7 <span style='color:#00A884'>CUATRO OPORTUNIDADES</span>",
+      "cuerpo_enriquecido": [
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Hubo una jovencita que decidió alejarse de la protección de su casa. Ella sentía que el mundo la estaba llamando, así que se marchó en búsqueda de una vida de placer y \"libertad\". En su corazón ella suprimió la idea de la familia y decidió que no necesitaba quedarse en casa con sus padres. Ella misma se había convertido recientemente en una madre, pero le atormentaba la idea de estar atada a alguien o a algo. Conoció a un joven que la sedujo con su personalidad y encanto, y juntos se fueron a construir una nueva vida. Abandonó a su hijo y huyó persiguiendo las inclinaciones de su corazón."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El problema, sin embargo, fue que su nueva vida era una vida de drogas, alcohol, y caos. En medio del desorden, concibieron otra hija, pero su vida se convirtió en una espiral incontrolable que los llevó a tocar fondo. Desperdiciaron todo su dinero, disiparon toda su dignidad, y destruyeron toda conexión con la familia. Estaban solos y sin hogar. Por causa de su descuidada forma de vida, esta jovencita terminó muy enferma, estaba al borde de la muerte. El cáncer consumió su cuerpo. Y como si fuera poco, no tenía un lugar donde recostar su cabeza, un lugar al que llamar hogar, todo lo que tenía eran sueños vacíos, hijos abandonados y un alma llena de amargura."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Su historia es muy parecida a la legendaria historia del joven que dejó su casa, demandando su herencia antes de tiempo, para lanzarse al mundo, y hallar que su rebelión solo lo conduciría al desastre y al quebrantamiento. Justo como esta jovencita, el joven terminó sin hogar, durmiendo con los cerdos y anhelando sus desechos. Un día, el joven decidió volver a su padre, decidió enmendar las cosas, reconocer sus errores y su necesidad de misericordia. En un punto de su vida, este momento también lo experimentó la jovencita. Estando recostada allí en la mitad de un parque, sobre una fría banca, mientras escuchaba que varios niños se burlaban de ella, se preguntó: “¿Qué hago aquí? ¿Cómo fue que mi vida llegó a esto? He cometido tantos errores, he hecho tantas cosas mal, ¡pero no quiero morir así!\". Y mientras estos pensamientos se levantaban en su cabeza, alguien se aproximó hacia ella, para orar por ella y durante esa oración ella se dio cuenta de que Dios estaba dándole una oportunidad. Todo ese tiempo ella había estado huyendo, no de su hogar o de su familia, sino de Dios, y este fue el punto de giro."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Desde ese día en adelante, su vida empezó a cambiar. Después de regresar al Señor, Él empezó a llevar orden al caos. Ella fue libre de sus adicciones, su relación con sus hijos fue restaurada, e incluso fue sanada de su enfermedad. Yo soy esa jovencita, yo soy la hija pródiga. Corrí y corrí, pero finalmente decidí regresar a mi Padre, y Él me dio la mejor oportunidad de mi vida. <b>Olga Morales</b>"
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "El joven del cual habla la Palabra en Lucas 15:11-24, refleja claramente la posición de muchos de nosotros cuando nos alejamos de Dios o cuando nunca hemos tomado la decisión de seguirlo. Cuando te alejas de la casa de tu Padre, esto es, del Reino de Dios, no solo te privas de Su amor o de grandes y maravillosas experiencias con Él a diario, también te pierdes de la oportunidad de vivir una vida feliz."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Recuerda que luego de que el joven tomara la decisión más sabia de su vida, recibió la oferta de cuatro preciosas oportunidades de parte de su padre:"
+        },
+        {
+          "tipo": "lista_pasos",
+          "contenido": [
+            " La oportunidad de tener un encuentro con Él.",
+            " La oportunidad de reconciliarse con Él y con sus allegados.",
+            " La oportunidad de la regeneración, a través de la cual le fue restituido todo lo que había perdido.",
+            " La oportunidad de la provisión, por la cual tuvo acceso a los recursos del Padre."
+          ]
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Hoy es un día de reflexión. Determínate a aprovechar estas cuatro oportunidades que Dios te da, no permitas que el temor, la duda o los placeres de este mundo pinten un nuevo cuadro lleno de mentiras. No aceptes la idea de que una vida feliz sin Dios es posible. Jesús quiere darte lo mejor, Él murió en la Cruz para darte vida, vida en abundancia, propósito y gozo."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Es necesario que te determines a buscarlo con todo tu corazón, pues como el famoso actor y experto en artes marciales <b>Chuck Norris</b> dijo en una ocasión:"
+        },
+        {
+          "tipo": "cita_resaltada",
+          "estilo": "box_gray",
+          "contenido": "<i>\"Los hombres de verdad viven por Cristo. Es importante hacer las paces con Dios mientras exista la oportunidad. La vida es tan frágil que nunca sabes cuándo se puede acabar. Puede terminarse en un abrir y cerrar de ojos, y luego puede ser muy tarde para aceptar el regalo de la salvación que solo proviene de Dios\"</i>."
+        },
+        {
+          "tipo": "parrafo_normal",
+          "contenido": "Jesús ha cambiado la vida de millones de personas, nos ha dado un propósito, un destino y un gozo tan grande que no se puede comparar con ninguna experiencia placentera que alguien pueda vivir. Determínate a buscar a Dios con todas tus fuerzas y Él transformará toda circunstancia."
+        }
+      ],
+      "vive_la_leccion": [
+        "1. ¿Qué cambios has visto en tu vida en esta semana?",
+        "2. De las 4 preciosas oportunidades, ¿cuál es la que más anhelas experimentar plenamente en tu vida?",
+        "3. Haz una oración con tus propias palabras pidiendo a Dios que puedas hacerlo."
+      ],
+      "recuerda": "No existe nada que pueda compararse con conocer a Jesús.",
+      "estudia": [
+        "Salmos 13",
+        "Salmos 14",
+        "Proverbios 7",
+        "Juan 8"
+      ]
+    }
+  ]
+}
